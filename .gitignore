@@ -1,0 +1,24 @@
+*.iml
+.gradle
+/local.properties
+/.idea/
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+*.jks
+*.keystore
+
+# Android build outputs
+app/build/
+build/
+
+# Gradle wrapper jar (kept: properties are tracked, jar is not)
+gradle/wrapper/gradle-wrapper.jar
+
+# Google services (user must supply their own)
+# google-services.json  <- kept as placeholder in repo
+
+# Large asset source files (only PNGs/text assets are tracked)

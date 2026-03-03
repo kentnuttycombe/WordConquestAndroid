@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Word Conquest</string>
+    <string name="btn_pvp">Player vs Player</string>
+    <string name="btn_pvc">Player vs CPU</string>
+    <string name="btn_tutorial">Tutorial</string>
+    <string name="btn_quest">Quest Mode</string>
+    <string name="btn_online">Online</string>
+    <string name="btn_submit">Submit Word</string>
+    <string name="btn_undo">Undo</string>
+    <string name="btn_clear">Clear</string>
+    <string name="btn_pass">Pass</string>
+    <string name="btn_back">Back</string>
+    <string name="min_letters">Minimum 3 letters!</string>
+    <string name="checking">Checking…</string>
+    <string name="game_over">Game Over!</string>
+    <string name="blue_wins">Blue Wins!</string>
+    <string name="red_wins">Red Wins!</string>
+    <string name="tie">Tie!</string>
+    <string name="turn_passed">Turn passed.</string>
+    <string name="ai_thinking">CPU thinking…</string>
+</resources>

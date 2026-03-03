@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Jungle palette -->
+    <color name="jungle_dark">#1a3d12</color>
+    <color name="jungle_bg">#0f172a</color>
+    <color name="jungle_gold">#FFF8DC</color>
+    <color name="jungle_brown">#4a2a0a</color>
+    <color name="jungle_gold_border">#8B6914</color>
+    <color name="jungle_green_dark">#2d6b1e</color>
+    <color name="jungle_green_mid">#3d8b2e</color>
+
+    <!-- Team colors -->
+    <color name="team_blue">#3B82F6</color>
+    <color name="team_red">#EF4444</color>
+    <color name="team_neutral">#A855F7</color>
+
+    <!-- UI colors -->
+    <color name="surface_dark">#1e293b</color>
+    <color name="text_primary">#e2e8f0</color>
+    <color name="text_secondary">#94a3b8</color>
+
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
